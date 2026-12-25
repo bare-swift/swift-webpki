@@ -1,0 +1,25 @@
+swift-webpki
+Copyright (c) 2026 The bare-swift Project Authors.
+
+This product is licensed under the Apache License, Version 2.0, with LLVM
+exceptions. See LICENSE for details.
+
+This product includes software derived from the following Rust sources:
+
+  rustls-webpki — https://crates.io/crates/rustls-webpki  (ISC),
+    Copyright 2015-2021 Brian Smith and the rustls-webpki contributors
+  rustls-pki-types — https://crates.io/crates/rustls-pki-types
+    (MIT OR Apache-2.0)
+
+See those projects for the original source and license. The Swift translation
+is independent; no Rust source is included. The test suite ports the unit
+tests in rustls-webpki 0.103.17 (src/) and the tests in its repository's
+tests/ directory at tag v/0.103.17, and the server name tests in
+rustls-pki-types 1.16.0.
+
+Test data:
+
+  Tests/WebPKITests/Fixtures/ is the rustls-webpki repository's tests/ data
+  (ISC). Fixtures/chromium/ is Chromium's verify_signed_data test data
+  (BSD-3-Clause, see Fixtures/chromium/LICENSE), as the crate vendors it.
+  Fixtures/generated/ is made by scripts/generate-fixtures.py.
